@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JAS - Modern SaaS Platform for your business needs. Premium solutions with cutting-edge technology.">
+  <meta name="keywords" content="SaaS, platform, business solutions, modern, technology">
+  <meta name="author" content="JAS">
+  <meta property="og:title" content="JAS - Modern SaaS Platform">
+  <meta property="og:description" content="Premium SaaS platform for modern businesses.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jas.onrender.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JAS - Modern SaaS Platform">
+  <meta name="twitter:description" content="Premium SaaS platform for modern businesses.">
+  <title>JAS - Modern SaaS Platform</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>J</text></svg>">
+</head>
+<body>
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="loading-logo">JAS</div>
+    <div class="loading-bar"><div class="loading-bar-fill"></div></div>
+  </div>
+
+  <div id="mobileOverlay" class="mobile-overlay"></div>
+  <div id="toastContainer" class="toast-container"></div>
+
+  <nav id="navbar" class="navbar">
+    <div class="container">
+      <a href="/" class="nav-logo"><span>JAS</span></a>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/services.html">Services</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li class="nav-guest"><a href="/login.html">Login</a></li>
+        <li class="nav-auth" style="display:none"><a href="/dashboard.html">Dashboard</a></li>
+        <li class="nav-auth" style="display:none"><a href="/profile.html">Profile</a></li>
+        <li class="nav-auth" style="display:none"><a href="#" onclick="handleLogout()">Logout</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">&#9728;&#65039;</button>
+        <a href="/register.html" class="btn btn-primary btn-sm nav-guest">Get Started</a>
+        <button id="hamburger" class="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="orb"></div>
+      <div class="orb"></div>
+      <div class="orb"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge"><span class="dot"></span> Now Available</div>
+        <h1 class="hero-title">Build The Future With <span>JAS</span></h1>
+        <p class="hero-description">A premium SaaS platform designed for modern businesses. Powerful, scalable, and beautifully crafted to accelerate your digital transformation.</p>
+        <div class="hero-buttons">
+          <a href="/register.html" class="btn btn-primary btn-lg">Get Started Free</a>
+          <a href="/about.html" class="btn btn-ghost btn-lg">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="hero-stat-value">10K+</div><div class="hero-stat-label">Active Users</div></div>
+          <div><div class="hero-stat-value">99.9%</div><div class="hero-stat-label">Uptime</div></div>
+          <div><div class="hero-stat-value">4.9</div><div class="hero-stat-label">Rating</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-visual-content">
+          <div class="dashboard-preview-row">
+            <div class="avatar">A</div>
+            <div class="info"><div class="name">Alex Rivera</div><div class="status">Active now</div></div>
+            <span class="badge badge-success">Pro</span>
+          </div>
+          <div class="dashboard-preview-row">
+            <div class="avatar">S</div>
+            <div class="info"><div class="name">Sarah Chen</div><div class="status">Online</div></div>
+            <span class="badge badge-success">Pro</span>
+          </div>
+          <div class="dashboard-preview-row">
+            <div class="avatar">M</div>
+            <div class="info"><div class="name">Marcus Wong</div><div class="status">Away</div></div>
+            <span class="badge badge-warning">Free</span>
+          </div>
+          <div class="preview-chart">
+            <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+            <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+            <div class="bar"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="nav-logo"><span>JAS</span></a>
+          <p>Modern SaaS platform empowering businesses with cutting-edge technology solutions.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Twitter">&#120143;</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="GitHub">&#128187;</a>
+          </div>
+        </div>
+        <div><h4>Product</h4><div class="footer-links"><a href="#">Features</a><a href="#">Pricing</a><a href="#">Integrations</a><a href="#">Changelog</a></div></div>
+        <div><h4>Company</h4><div class="footer-links"><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/contact.html">Contact</a><a href="#">Blog</a></div></div>
+        <div><h4>Legal</h4><div class="footer-links"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Security</a><a href="#">Cookies</a></div></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 JAS. All rights reserved.</span>
+        <span>Made with &#10084;&#65039;</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/theme.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About JAS - Learn about our mission, vision, and the team behind the platform.">
+  <title>About - JAS</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>J</text></svg>">
+</head>
+<body>
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="loading-logo">JAS</div>
+    <div class="loading-bar"><div class="loading-bar-fill"></div></div>
+  </div>
+  <div id="mobileOverlay" class="mobile-overlay"></div>
+  <div id="toastContainer" class="toast-container"></div>
+
+  <nav id="navbar" class="navbar">
+    <div class="container">
+      <a href="/" class="nav-logo"><span>JAS</span></a>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about.html" class="active">About</a></li>
+        <li><a href="/services.html">Services</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li class="nav-guest"><a href="/login.html">Login</a></li>
+        <li class="nav-auth" style="display:none"><a href="/dashboard.html">Dashboard</a></li>
+        <li class="nav-auth" style="display:none"><a href="/profile.html">Profile</a></li>
+        <li class="nav-auth" style="display:none"><a href="#" onclick="handleLogout()">Logout</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">&#9728;&#65039;</button>
+        <a href="/register.html" class="btn btn-primary btn-sm nav-guest">Get Started</a>
+        <button id="hamburger" class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section" style="padding-top:140px">
+    <div class="container">
+      <div class="section-header reveal">
+        <h1 class="section-title">About JAS</h1>
+        <p class="section-subtitle">Empowering innovation through cutting-edge technology and exceptional design.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <h3>Our Mission</h3>
+          <p>At JAS, we believe in the power of technology to transform businesses. Our platform provides the tools and infrastructure needed to build, scale, and succeed in the digital age.</p>
+          <p>Founded with a vision to democratize access to premium SaaS tools, we've grown into a trusted platform serving thousands of businesses worldwide.</p>
+          <div class="features-list">
+            <div class="feature-item">
+              <div class="feature-icon">&#127919;</div>
+              <div><strong>Mission-Driven</strong><br><span style="color:var(--text-secondary);font-size:0.9rem">Building tools that make a difference</span></div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">&#128200;</div>
+              <div><strong>Data-First</strong><br><span style="color:var(--text-secondary);font-size:0.9rem">Leveraging insights for better decisions</span></div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">&#129309;</div>
+              <div><strong>Community Focused</strong><br><span style="color:var(--text-secondary);font-size:0.9rem">Building together with our users</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual reveal">
+          <div class="stats-card">
+            <div class="number">10K+</div>
+            <div class="label">Active Users</div>
+          </div>
+          <div class="stats-card">
+            <div class="number">50+</div>
+            <div class="label">Team Members</div>
+          </div>
+          <div class="stats-card">
+            <div class="number">99.9%</div>
+            <div class="label">Uptime</div>
+          </div>
+          <div class="stats-card">
+            <div class="number">150+</div>
+            <div class="label">Countries</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="nav-logo"><span>JAS</span></a>
+          <p>Modern SaaS platform empowering businesses with cutting-edge technology solutions.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Twitter">&#120143;</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="GitHub">&#128187;</a>
+          </div>
+        </div>
+        <div><h4>Product</h4><div class="footer-links"><a href="#">Features</a><a href="#">Pricing</a><a href="#">Integrations</a><a href="#">Changelog</a></div></div>
+        <div><h4>Company</h4><div class="footer-links"><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/contact.html">Contact</a><a href="#">Blog</a></div></div>
+        <div><h4>Legal</h4><div class="footer-links"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Security</a><a href="#">Cookies</a></div></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 JAS. All rights reserved.</span>
+        <span>Made with &#10084;&#65039;</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/theme.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JAS Services - Explore our comprehensive suite of SaaS solutions.">
+  <title>Services - JAS</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>J</text></svg>">
+</head>
+<body>
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="loading-logo">JAS</div>
+    <div class="loading-bar"><div class="loading-bar-fill"></div></div>
+  </div>
+  <div id="mobileOverlay" class="mobile-overlay"></div>
+  <div id="toastContainer" class="toast-container"></div>
+
+  <nav id="navbar" class="navbar">
+    <div class="container">
+      <a href="/" class="nav-logo"><span>JAS</span></a>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/services.html" class="active">Services</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li class="nav-guest"><a href="/login.html">Login</a></li>
+        <li class="nav-auth" style="display:none"><a href="/dashboard.html">Dashboard</a></li>
+        <li class="nav-auth" style="display:none"><a href="/profile.html">Profile</a></li>
+        <li class="nav-auth" style="display:none"><a href="#" onclick="handleLogout()">Logout</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">&#9728;&#65039;</button>
+        <a href="/register.html" class="btn btn-primary btn-sm nav-guest">Get Started</a>
+        <button id="hamburger" class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section" style="padding-top:140px">
+    <div class="container">
+      <div class="section-header reveal">
+        <h1 class="section-title">Our Services</h1>
+        <p class="section-subtitle">Comprehensive solutions designed to accelerate your business growth.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">&#9889;</div>
+          <h3>Lightning Speed</h3>
+          <p>Ultra-fast performance with global CDN and optimized infrastructure ensuring blazing-fast load times everywhere.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">&#128274;</div>
+          <h3>Enterprise Security</h3>
+          <p>Bank-grade encryption, SOC 2 compliance, and advanced threat protection keep your data safe and secure.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">&#128200;</div>
+          <h3>Advanced Analytics</h3>
+          <p>Real-time insights with beautiful dashboards. Make data-driven decisions with comprehensive reporting tools.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">&#129302;</div>
+          <h3>AI Integration</h3>
+          <p>Leverage artificial intelligence for automation, predictions, and intelligent recommendations tailored to your needs.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">&#128640;</div>
+          <h3>Auto Scaling</h3>
+          <p>Infrastructure that grows with you. Automatic scaling handles traffic spikes without any performance degradation.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">&#128295;</div>
+          <h3>API Ecosystem</h3>
+          <p>RESTful APIs, webhooks, and SDKs for seamless integration with your existing tools and workflows.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="nav-logo"><span>JAS</span></a>
+          <p>Modern SaaS platform empowering businesses with cutting-edge technology solutions.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Twitter">&#120143;</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="GitHub">&#128187;</a>
+          </div>
+        </div>
+        <div><h4>Product</h4><div class="footer-links"><a href="#">Features</a><a href="#">Pricing</a><a href="#">Integrations</a><a href="#">Changelog</a></div></div>
+        <div><h4>Company</h4><div class="footer-links"><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/contact.html">Contact</a><a href="#">Blog</a></div></div>
+        <div><h4>Legal</h4><div class="footer-links"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Security</a><a href="#">Cookies</a></div></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 JAS. All rights reserved.</span>
+        <span>Made with &#10084;&#65039;</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/theme.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

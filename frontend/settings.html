@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JAS Settings - Configure your preferences.">
+  <title>Settings - JAS</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>J</text></svg>">
+</head>
+<body>
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="loading-logo">JAS</div>
+    <div class="loading-bar"><div class="loading-bar-fill"></div></div>
+  </div>
+  <div id="mobileOverlay" class="mobile-overlay"></div>
+  <div id="toastContainer" class="toast-container"></div>
+
+  <nav id="navbar" class="navbar">
+    <div class="container">
+      <a href="/" class="nav-logo"><span>JAS</span></a>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/services.html">Services</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li class="nav-guest"><a href="/login.html">Login</a></li>
+        <li class="nav-auth" style="display:none"><a href="/dashboard.html">Dashboard</a></li>
+        <li class="nav-auth" style="display:none"><a href="/profile.html">Profile</a></li>
+        <li class="nav-auth" style="display:none"><a href="/settings.html" class="active">Settings</a></li>
+        <li class="nav-auth" style="display:none"><a href="#" onclick="handleLogout()">Logout</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">&#9728;&#65039;</button>
+        <a href="/register.html" class="btn btn-primary btn-sm nav-guest">Get Started</a>
+        <button id="hamburger" class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="profile-page">
+    <div class="container" id="settingsContent">
+      <div class="section-header" style="margin-bottom:40px">
+        <h1 class="section-title">Settings</h1>
+        <p class="section-subtitle">Manage your account preferences and configurations.</p>
+      </div>
+
+      <div class="profile-content">
+        <div class="dashboard-card">
+          <h3>Preferences</h3>
+          <div class="form-group">
+            <label for="themeSelect">Theme</label>
+            <select id="themeSelect" class="form-control" onchange="saveSetting('theme', this.value)">
+              <option value="system">System</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="languageSelect">Language</label>
+            <select id="languageSelect" class="form-control" onchange="saveSetting('language', this.value)">
+              <option value="en">English</option>
+              <option value="es">Spanish</option>
+              <option value="fr">French</option>
+              <option value="de">German</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="timezoneSelect">Timezone</label>
+            <select id="timezoneSelect" class="form-control" onchange="saveSetting('timezone', this.value)">
+              <option value="UTC">UTC</option>
+              <option value="America/New_York">Eastern Time</option>
+              <option value="America/Chicago">Central Time</option>
+              <option value="America/Denver">Mountain Time</option>
+              <option value="America/Los_Angeles">Pacific Time</option>
+              <option value="Europe/London">London</option>
+              <option value="Asia/Tokyo">Tokyo</option>
+            </select>
+          </div>
+        </div>
+        <div class="dashboard-card">
+          <h3>Notifications</h3>
+          <div class="form-group" style="display:flex;align-items:center;justify-content:space-between">
+            <label style="margin:0">Email Notifications</label>
+            <input type="checkbox" id="emailNotifications" onchange="saveSetting('emailNotifications', this.checked)" style="width:20px;height:20px;accent-color:var(--primary)">
+          </div>
+          <div class="form-group" style="display:flex;align-items:center;justify-content:space-between">
+            <label style="margin:0">Push Notifications</label>
+            <input type="checkbox" id="pushNotifications" onchange="saveSetting('pushNotifications', this.checked)" style="width:20px;height:20px;accent-color:var(--primary)">
+          </div>
+          <div class="form-group" style="display:flex;align-items:center;justify-content:space-between">
+            <label style="margin:0">Two-Factor Auth</label>
+            <input type="checkbox" id="twoFactorAuth" onchange="saveSetting('twoFactorAuth', this.checked)" style="width:20px;height:20px;accent-color:var(--primary)">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/theme.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

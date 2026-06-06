@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your JAS Profile - Manage your account.">
+  <title>Profile - JAS</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>J</text></svg>">
+</head>
+<body>
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="loading-logo">JAS</div>
+    <div class="loading-bar"><div class="loading-bar-fill"></div></div>
+  </div>
+  <div id="mobileOverlay" class="mobile-overlay"></div>
+  <div id="toastContainer" class="toast-container"></div>
+
+  <nav id="navbar" class="navbar">
+    <div class="container">
+      <a href="/" class="nav-logo"><span>JAS</span></a>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/services.html">Services</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li class="nav-guest"><a href="/login.html">Login</a></li>
+        <li class="nav-auth" style="display:none"><a href="/dashboard.html">Dashboard</a></li>
+        <li class="nav-auth" style="display:none"><a href="/profile.html" class="active">Profile</a></li>
+        <li class="nav-auth" style="display:none"><a href="#" onclick="handleLogout()">Logout</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">&#9728;&#65039;</button>
+        <a href="/register.html" class="btn btn-primary btn-sm nav-guest">Get Started</a>
+        <button id="hamburger" class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="profile-page">
+    <div class="container" id="profileContent">
+      <div class="profile-header-card">
+        <div id="profileInitial" class="profile-avatar-large">U</div>
+        <div class="profile-info">
+          <h2 id="profileName">User</h2>
+          <p id="profileEmail">user@example.com</p>
+          <p style="color:var(--text-muted);font-size:0.85rem">Member since <span id="profileJoinDate">today</span></p>
+        </div>
+      </div>
+
+      <div class="profile-content">
+        <div class="dashboard-card">
+          <h3>Edit Profile</h3>
+          <form id="profileForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" class="form-control" required minlength="2">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%">Save Changes</button>
+          </form>
+        </div>
+        <div class="dashboard-card">
+          <h3>Account Overview</h3>
+          <div style="color:var(--text-secondary);font-size:0.9rem">
+            <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--border-color)"><span>Plan</span><strong style="color:var(--text-primary)">Free</strong></div>
+            <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--border-color)"><span>Storage Used</span><strong style="color:var(--text-primary)">245 MB / 1 GB</strong></div>
+            <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--border-color)"><span>API Calls</span><strong style="color:var(--text-primary)">1,234 / 10,000</strong></div>
+            <div style="display:flex;justify-content:space-between;padding:12px 0"><span>Status</span><strong style="color:var(--secondary)">Active</strong></div>
+          </div>
+          <div style="margin-top:16px">
+            <a href="/settings.html" class="btn btn-ghost btn-sm" style="width:100%">&#9881; Account Settings</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/theme.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
